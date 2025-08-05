@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>All-in-One AI Tools</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f0f4f7;
+      color: #333;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #cfe3e9;
+      padding: 20px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    nav {
+      background-color: #9db7c3;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+    }
+    h1 {
+      margin: 0;
+    }
+    .category {
+      margin: 30px;
+      padding: 20px;
+      background-color: #e2ebef;
+      border-left: 6px solid #6c9eb2;
+      border-radius: 8px;
+    }
+    .category h2 {
+      margin-top: 0;
+      color: #2a4c58;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .tool-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 15px;
+      margin-top: 15px;
+    }
+    .tool {
+      background-color: #ffffff;
+      border: 1px solid #cdd8dd;
+      border-radius: 6px;
+      padding: 15px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+      transition: transform 0.2s, background-color 0.3s;
+    }
+    .tool:hover {
+      transform: translateY(-5px);
+      background-color: #f8fcff;
+    }
+    .tool a {
+      text-decoration: none;
+      color: #2a4c58;
+      font-weight: bold;
+      font-size: 1.1em;
+    }
+    .tool .usage {
+      font-size: 0.9em;
+      color: #666;
+      margin-top: 5px;
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      background-color: #d1e0e0;
+      color: #444;
+      font-size: 0.9em;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>All-in-One AI Tools Directory</h1>
+    <p>Explore top AI tools by category</p>
+  </header>
+
+  <nav>
+    <a href="#chatbots">Chatbots</a>
+    <a href="#image">Image</a>
+    <a href="#video">Video</a>
+    <a href="#voice">Voice</a>
+  </nav>
+
+  <div class="category" id="chatbots">
+    <h2>🧠 Chatbots / Conversational AI</h2>
+    <div class="tool-list">
+      <div class="tool"><a href="https://chat.openai.com" target="_blank">ChatGPT</a><div class="usage">Conversations & problem solving</div></div>
+      <div class="tool"><a href="https://gemini.google.com" target="_blank">Google Gemini</a><div class="usage">Advanced AI assistant</div></div>
+      <div class="tool"><a href="https://claude.ai" target="_blank">Claude</a><div class="usage">Creative writing & Q&A</div></div>
+      <div class="tool"><a href="https://poe.com" target="_blank">Poe</a><div class="usage">Multi-bot chat access</div></div>
+      <div class="tool"><a href="https://www.perplexity.ai" target="_blank">Perplexity AI</a><div class="usage">Instant answers with sources</div></div>
+    </div>
+  </div>
+
+  <div class="category" id="image">
+    <h2>🖼️ Image Generation</h2>
+    <div class="tool-list">
+      <div class="tool"><a href="https://openai.com/dall-e" target="_blank">DALL·E</a><div class="usage">Generate images from text</div></div>
+      <div class="tool"><a href="https://www.midjourney.com" target="_blank">Midjourney</a><div class="usage">Artistic image generation</div></div>
+      <div class="tool"><a href="https://leonardo.ai" target="_blank">Leonardo AI</a><div class="usage">Game/illustration designs</div></div>
+      <div class="tool"><a href="https://ideogram.ai" target="_blank">Ideogram</a><div class="usage">Text art image creation</div></div>
+      <div class="tool"><a href="https://www.bing.com/images/create" target="_blank">Bing Image Creator</a><div class="usage">Microsoft’s image AI</div></div>
+    </div>
+  </div>
+
+  <div class="category" id="video">
+    <h2>🎞️ Video Generation</h2>
+    <div class="tool-list">
+      <div class="tool"><a href="https://openai.com/sora" target="_blank">Sora</a><div class="usage">Video from prompts (preview)</div></div>
+      <div class="tool"><a href="https://runwayml.com" target="_blank">Runway ML</a><div class="usage">AI video creation/editing</div></div>
+      <div class="tool"><a href="https://pika.art" target="_blank">Pika Labs</a><div class="usage">Creative video tools</div></div>
+      <div class="tool"><a href="https://www.synthesia.io" target="_blank">Synthesia</a><div class="usage">Talking AI avatars</div></div>
+      <div class="tool"><a href="https://www.heygen.com" target="_blank">HeyGen</a><div class="usage">Avatar videos from script</div></div>
+    </div>
+  </div>
+
+  <div class="category" id="voice">
+    <h2>🔊 Voice / Text-to-Speech</h2>
+    <div class="tool-list">
+      <div class="tool"><a href="https://www.elevenlabs.io" target="_blank">ElevenLabs</a><div class="usage">Realistic voice generation</div></div>
+      <div class="tool"><a href="https://play.ht" target="_blank">Play.ht</a><div class="usage">Audio content creator</div></div>
+      <div class="tool"><a href="https://www.descript.com" target="_blank">Descript</a><div class="usage">Podcast and voice editing</div></div>
+      <div class="tool"><a href="https://murf.ai" target="_blank">Murf AI</a><div class="usage">Voiceover for videos</div></div>
+    </div>
+  </div>
+
+  <footer>
+    © 2025 Created by Nitheesh | All AI tool links belong to their respective owners.
+  </footer>
+</body>
+</html>
